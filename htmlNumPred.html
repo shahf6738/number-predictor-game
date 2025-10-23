@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="cssNumPred.css" />
+    <title>Number Predictor</title>
+  </head>
+  <body>
+    <div class="background-animation"></div>
+
+    <div class="container">
+      <header class="header">
+        <div class="logo-icon">🔮</div>
+        <h1 class="title">Number Predictor</h1>
+        <p class="subtitle">Experience the magic of mathematics</p>
+      </header>
+
+      <div class="content-wrapper">
+        <section class="card step-1">
+          <div class="step-badge">Step 1</div>
+          <h3>Choose Your Number</h3>
+          <p>Think of a number in your mind</p>
+          <p>Ask your friend to choose the same number</p>
+          <p class="highlight">Add both numbers together</p>
+        </section>
+
+        <section class="card step-2">
+          <div class="step-badge">Step 2</div>
+          <h3>Add This Number</h3>
+          <input
+            type="text"
+            id="screen"
+            class="number-display"
+            readonly
+            placeholder="Click below to reveal"
+          />
+          <button onclick="myFunction1()" class="btn btn-primary">
+            <span class="btn-text">Reveal Number</span>
+            <span class="btn-icon">✨</span>
+          </button>
+        </section>
+
+        <section class="card step-3">
+          <div class="step-badge">Step 3</div>
+          <h3>Share & Give</h3>
+          <p>Take half of the total</p>
+          <p>Give that half to charity</p>
+          <p>Return your friend's number back to them</p>
+          <p class="highlight">The number you have left is...</p>
+        </section>
+
+        <section class="card step-4">
+          <div class="step-badge">Result</div>
+          <h3>Your Remaining Number</h3>
+          <input
+            type="text"
+            id="screen1"
+            class="number-display result"
+            readonly
+            placeholder="Click predict to see magic"
+          />
+          <div class="button-group">
+            <button onclick="myFunction2()" class="btn btn-success">
+              <span class="btn-text">Predict</span>
+              <span class="btn-icon">🎯</span>
+            </button>
+            <button onclick="myFunction3()" class="btn btn-secondary">
+              <span class="btn-text">Try Again</span>
+              <span class="btn-icon">🔄</span>
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <footer class="footer">
+        <p>✨ Math is magic when you know the trick ✨</p>
+      </footer>
+    </div>
+
+    <script src="jsNumPred.js"></script>
+  </body>
+</html>
